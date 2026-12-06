@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b13">
+<meta name="description" content="SugarMiner Green — 以清新綠色風格打造的 Minecraft 啟動器。集中管理遊戲實例、模組與遊戲設定。">
+<title>SugarMiner Green — 你的 Minecraft 世界管理中心</title>
+<style>
+:root{--bg:#071b13;--bg2:#0b2419;--panel:#102d20;--panel2:#143927;--green:#72e6a0;--mint:#b8ffd0;--text:#effff4;--muted:#a8c5b2;--line:rgba(184,255,208,.14);--shadow:0 24px 70px #0008}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#17452d 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#a5ffc4,#36ad68);display:grid;place-items:center;color:#07321c;font-size:23px;box-shadow:0 8px 25px #52d88733}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--mint)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:13px;padding:12px 19px;background:var(--green);color:#062414;font-weight:800;box-shadow:0 10px 30px #55d8892a;transition:.2s}.navcta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.secondary{background:#ffffff0b;border:1px solid var(--line);color:var(--text);box-shadow:none}
+.hero{padding:88px 0 74px;display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #72e6a044;background:#72e6a012;border-radius:999px;color:var(--mint);font-size:12px;font-weight:800;letter-spacing:1px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 14px var(--green)}h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin:22px 0 18px}h1 span{color:var(--green)}.lead{color:var(--muted);font-size:17px;max-width:570px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0 20px}.tiny{color:#789b85;font-size:12px}.visual{position:relative;min-height:390px;display:grid;place-items:center}.glow{position:absolute;width:330px;height:330px;background:#48d47a22;filter:blur(60px);border-radius:50%}.app{position:relative;width:min(100%,470px);border:1px solid #b8ffd02b;border-radius:22px;background:linear-gradient(145deg,#153b29f2,#0b2018f2);box-shadow:var(--shadow);overflow:hidden;transform:rotate(1deg)}.appbar{height:44px;display:flex;align-items:center;padding:0 16px;gap:7px;border-bottom:1px solid var(--line);color:#a8c5b2;font-size:11px}.win{width:7px;height:7px;border-radius:50%;background:#6bdc93}.mock{display:grid;grid-template-columns:108px 1fr;min-height:270px}.side{padding:18px 11px;border-right:1px solid var(--line)}.sideitem{padding:8px 9px;margin:5px 0;border-radius:8px;font-size:10px;color:#9bbba7}.sideitem.active{background:#63d88d20;color:#b8ffd0}.mainmock{padding:22px 20px}.hello{font-size:19px;font-weight:850}.sub{font-size:10px;color:#9bbba7}.gamecard{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(120deg,#1d5636,#103321)}.gamecard strong{font-size:14px}.gamecard p{font-size:10px;color:#b6d8c1;margin:5px 0 14px}.play{display:inline-block;padding:7px 18px;border-radius:8px;background:#8df0ae;color:#082b18;font-size:10px;font-weight:900}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.stat{padding:12px 8px;border:1px solid var(--line);border-radius:10px;font-size:9px;color:#9bbba7}.stat b{display:block;color:#eaffef;font-size:14px}
+.section{padding:72px 0}.sectionhead{text-align:center;max-width:680px;margin:0 auto 36px}.kicker{color:var(--green);font-size:12px;font-weight:850;letter-spacing:1.8px}.section h2{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:10px 0}.sectionhead p{color:var(--muted);margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:24px;border-radius:18px;background:linear-gradient(145deg,#123323,#0b2118);border:1px solid var(--line);min-height:190px}.ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#72e6a018;color:var(--green);font-size:21px;margin-bottom:16px}.feature h3{margin:0 0 7px;font-size:17px}.feature p{margin:0;color:var(--muted);font-size:13px}.band{padding:36px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#28694377,transparent 48%),#0d291c;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px}.band h2{margin:0 0 8px;font-size:27px}.band p{margin:0;color:var(--muted);font-size:14px}.downloads{display:grid;grid-template-columns:1fr 1fr;gap:16px}.download{padding:25px;border-radius:18px;border:1px solid var(--line);background:#102b1e}.download .tag{font-size:11px;color:var(--green);font-weight:800;letter-spacing:1px}.download h3{margin:8px 0 4px}.download p{font-size:13px;color:var(--muted);min-height:42px}.download .btn{width:100%;margin-top:12px}.requirements{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:25px}.pill{padding:8px 13px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:12px}footer{border-top:1px solid var(--line);padding:30px 0;color:#82a48e;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:var(--mint)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:62px 0 42px;gap:12px}.visual{min-height:330px}.features{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.band{grid-template-columns:1fr}.band .btn{justify-self:start}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}nav{height:66px}.navcta{padding:9px 12px;font-size:12px}.features,.downloads{grid-template-columns:1fr}.feature{min-height:auto}.visual{min-height:300px}.mock{grid-template-columns:85px 1fr}.side{padding:13px 7px}.mainmock{padding:17px 13px}.band{padding:25px}.section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav>
+    <a class="brand" href="#"><span class="logo">🍵</span><span>SugarMiner <span style="color:var(--green)">Green</span></span></a>
+    <div class="navlinks"><a href="#features">特色功能</a><a href="#about">關於專案</a><a href="#download">下載</a></div>
+    <a class="navcta" href="https://github.com/gavin06228/SugarMinerGreen/releases">立即下載 ↗</a>
+  </nav>
+</header>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> MINECRAFT LAUNCHER · WINDOWS</div>
+    <h1>你的世界，<br><span>由綠開始。</span></h1>
+    <p class="lead">SugarMiner Green 是一款以清新綠色為主題的 Minecraft 啟動器。把遊戲啟動、實例整理與模組管理集中在同一個地方，讓每一次開啟遊戲都更簡單。</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/gavin06228/SugarMinerGreen/releases">⬇ 下載 SugarMiner Green</a>
+      <a class="btn secondary" href="https://github.com/gavin06228/SugarMinerGreen">查看 GitHub ↗</a>
+    </div>
+    <div class="tiny">目前發布版本：v1.0.0 · Windows x64</div>
+  </div>
+  <div class="visual" aria-label="SugarMiner Green launcher interface illustration">
+    <div class="glow"></div>
+    <div class="app">
+      <div class="appbar"><i class="win"></i><i class="win"></i><i class="win"></i><span style="margin-left:8px">SugarMiner Green</span></div>
+      <div class="mock">
+        <aside class="side"><div class="sideitem active">⌂　首頁</div><div class="sideitem">▣　遊戲實例</div><div class="sideitem">▤　下載中心</div><div class="sideitem">✦　模組管理</div><div class="sideitem">⚙　設定</div></aside>
+        <div class="mainmock"><div class="hello">準備好開始冒險了嗎？</div><div class="sub">WELCOME BACK, PLAYER</div><div class="gamecard"><strong>我的 Minecraft 世界</strong><p>選擇版本，整理模組，開始你的旅程。</p><span class="play">▶ PLAY</span></div><div class="stats"><div class="stat"><b>Java</b>環境檢查</div><div class="stat"><b>RAM</b>記憶體設定</div><div class="stat"><b>Mods</b>模組整理</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="sectionhead"><div class="kicker">MADE FOR YOUR ADVENTURE</div><h2>把繁瑣的事，交給啟動器</h2><p>從遊戲實例到模組整理，讓你的 Minecraft 環境更有條理。以下為專案設計方向，實際可用功能以各版本發布說明為準。</p></div>
+    <div class="features">
+      <article class="feature"><div class="ico">🎮</div><h3>遊戲實例管理</h3><p>將不同版本與遊玩環境分開整理，讓測試新模組或切換遊戲版本更方便。</p></article>
+      <article class="feature"><div class="ico">🧩</div><h3>模組與載入器</h3><p>以單一啟動器管理 Fabric、Forge、NeoForge 等不同遊戲環境。</p></article>
+      <article class="feature"><div class="ico">☕</div><h3>Java 環境</h3><p>協助檢查 Java 環境，並讓遊戲啟動所需設定更容易掌握。</p></article>
+      <article class="feature"><div class="ico">⚙️</div><h3>效能設定</h3><p>集中管理記憶體等遊戲啟動設定，依照電腦狀況調整遊戲環境。</p></article>
+      <article class="feature"><div class="ico">🛡️</div><h3>備份與檢查</h3><p>以備份與相容性檢查為方向，幫助降低更動遊戲檔案時的風險。</p></article>
+      <article class="feature"><div class="ico">🌏</div><h3>多語系介面</h3><p>以繁體中文為主要介紹語言，並朝簡體中文與英文使用體驗發展。</p></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="band">
+      <div><div class="kicker">ONE LAUNCHER, MANY WORLDS</div><h2>一款啟動器，管理不同玩法。</h2><p>SugarMiner Green 是同一個產品版本；不同 Minecraft 載入器是啟動器內的遊戲環境選項，不會拆成多個啟動器版本。</p></div>
+      <a class="btn secondary" href="https://github.com/gavin06228/SugarMinerGreen">探索專案 ↗</a>
+    </div>
+  </div>
+</section>
+<section class="section" id="download">
+  <div class="wrap">
+    <div class="sectionhead"><div class="kicker">GET STARTED</div><h2>準備好開始了嗎？</h2><p>從 GitHub Releases 取得最新版本。選擇適合你的 Windows 下載方式。</p></div>
+    <div class="downloads">
+      <article class="download"><div class="tag">RECOMMENDED · INSTALLER</div><h3>Windows 安裝版</h3><p>適合希望將 SugarMiner Green 安裝到 Windows 電腦的使用者。</p><a class="btn" href="https://github.com/gavin06228/SugarMinerGreen/releases/download/v1.0.0/SugarMinerGreen-Setup-1.0.0-win-x64.exe">下載安裝版 .EXE ↓</a></article>
+      <article class="download"><div class="tag">PORTABLE · ZIP</div><h3>免安裝便攜版</h3><p>下載 ZIP 壓縮檔，解壓縮後從資料夾執行。</p><a class="btn secondary" href="https://github.com/gavin06228/SugarMinerGreen/releases/download/v1.0.0/SugarMinerGreen-Portable-1.0.0-win-x64.zip">下載便攜版 .ZIP ↓</a></article>
+    </div>
+    <div class="requirements"><span class="pill">Windows 10 / 11</span><span class="pill">64-bit</span><span class="pill">版本 v1.0.0</span><span class="pill">開源專案頁面</span></div>
+    <p class="tiny" style="text-align:center;margin-top:18px">下載前請先閱讀該版本的發布說明；若連結失效，請前往 <a style="color:var(--mint);text-decoration:underline" href="https://github.com/gavin06228/SugarMinerGreen/releases">Releases 頁面</a> 選擇最新版本。</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>🍵 © SugarMiner Green · Build your world, one cup at a time.</span><span><a href="https://github.com/gavin06228/SugarMinerGreen">GitHub</a>　·　<a href="https://github.com/gavin06228/SugarMinerGreen/issues">回報問題</a>　·　<a href="https://github.com/gavin06228/SugarMinerGreen/releases">Releases</a></span></div></footer>
+</body>
+</html>
